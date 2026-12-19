@@ -1,0 +1,21 @@
+{
+  "model": "XGB",
+  "seeds_used": 30,
+  "files": [
+    "results_XGB.csv"
+  ],
+  "best_run": {
+    "method": "KOA",
+    "seed": 15,
+    "params": {
+      "n_estimators": 357,
+      "max_depth": 10,
+      "learning_rate": 0.026533976814866744,
+      "subsample": 0.6905861470942083,
+      "colsample_bytree": 0.8509519239649561,
+      "min_child_weight": 7.767995117782694
+    },
+    "test_f1": 0.7502
+  },
+  "default_test_f1": 0.736
+}
