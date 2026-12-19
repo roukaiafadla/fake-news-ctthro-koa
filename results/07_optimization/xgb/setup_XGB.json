@@ -1,0 +1,16 @@
+{
+  "model": "XGB",
+  "fe": 200,
+  "runs": 30,
+  "default_fitness": 0.26959999999999995,
+  "phases_example": [
+    [
+      "CTTHRO",
+      92
+    ],
+    [
+      "KOA",
+      196
+    ]
+  ]
+}

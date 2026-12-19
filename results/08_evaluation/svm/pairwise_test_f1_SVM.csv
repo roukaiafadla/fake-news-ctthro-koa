@@ -1,0 +1,7 @@
+A,B,wilcoxon_p,cliffs_delta,effect,holm_p,significant_0.05
+CTTHRO -> KOA,CTTHRO,0.5158484429121017,0.04111111111111111,negligible,1.0,False
+CTTHRO -> KOA,KOA,0.46619403462565867,0.08555555555555555,negligible,1.0,False
+CTTHRO -> KOA,random search,0.761065473780036,-0.05,negligible,1.0,False
+CTTHRO,KOA,1.0,0.06,negligible,1.0,False
+CTTHRO,random search,0.6263462882488966,-0.09444444444444444,negligible,1.0,False
+KOA,random search,0.6891349940127396,-0.17666666666666667,small,1.0,False

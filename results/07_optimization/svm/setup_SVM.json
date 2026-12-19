@@ -1,0 +1,16 @@
+{
+  "model": "SVM",
+  "fe": 200,
+  "runs": 30,
+  "default_fitness": 0.237,
+  "phases_example": [
+    [
+      "CTTHRO",
+      92
+    ],
+    [
+      "KOA",
+      196
+    ]
+  ]
+}

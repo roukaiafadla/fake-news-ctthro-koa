@@ -1,0 +1,21 @@
+{
+  "dim": 10,
+  "fe": 2000,
+  "runs": 30,
+  "functions": [
+    "sphere",
+    "sphere (shifted)",
+    "rastrigin",
+    "rastrigin (shifted)",
+    "ackley",
+    "ackley (shifted)",
+    "rosenbrock",
+    "rosenbrock (shifted)"
+  ],
+  "methods": [
+    "random search",
+    "CTTHRO",
+    "KOA",
+    "CTTHRO -> KOA"
+  ]
+}

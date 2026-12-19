@@ -1,0 +1,21 @@
+{
+  "n_rows": 16894,
+  "text_model": "sentence-transformers/all-mpnet-base-v2",
+  "clip_model": "openai/clip-vit-base-patch32",
+  "shapes": {
+    "text_mpnet": [
+      16894,
+      768
+    ],
+    "text_clip": [
+      16894,
+      512
+    ],
+    "img_clip": [
+      16894,
+      512
+    ]
+  },
+  "failed_images": 0,
+  "device": "cuda"
+}

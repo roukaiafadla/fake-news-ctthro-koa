@@ -1,0 +1,5 @@
+method,runs,fitness_mean,fitness_std,fitness_best,f1_mean,minutes_per_run
+CTTHRO -> KOA,30,0.2505,0.0023,0.2455,0.7495,21.1499
+CTTHRO,30,0.2524,0.0015,0.2495,0.7476,16.0133
+KOA,30,0.2512,0.0023,0.2454,0.7488,30.7869
+random search,30,0.2531,0.0016,0.25,0.7469,17.5152

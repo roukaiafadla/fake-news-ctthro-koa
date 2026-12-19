@@ -1,0 +1,18 @@
+{
+  "rows_total": 16909,
+  "rows_kept": 16894,
+  "rows_dropped": 15,
+  "split_sizes": {
+    "train": 11840,
+    "test": 2527,
+    "val": 2527
+  },
+  "default_image_rows": 456,
+  "n_groups": 15098,
+  "baselines": {
+    "majority_class_accuracy": 0.5477,
+    "platform_only_accuracy": 0.7309,
+    "platform_only_balanced_accuracy": 0.7096
+  },
+  "seed": 42
+}

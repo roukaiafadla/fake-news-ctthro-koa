@@ -1,0 +1,11 @@
+hash,n_items,example,% real,platform
+5e3f20fc,146,"['apnews', '1.png']",91.8,apnews
+b32bc811,131,"['cdc_gov', '0.ico']",97.7,cdc_gov
+9fbbaa2a,47,"['washingtonpost', '49.jpeg']",89.4,washingtonpost
+06a11bdf,33,"['misleadingthumbnails', '52.png']",0.0,reddit
+9825c181,28,"['washingtonpost', '1.jpeg']",89.3,washingtonpost
+42b40730,14,"['cdc_gov', '1.ico']",100.0,cdc_gov
+c3a5aac2,13,"['snope', '12292.jpeg']",23.1,snope
+244b253a,12,"['nytimes', '367.png']",91.7,cnn
+8b61c3a7,12,"['HeresAFunFact', '357.png']",91.7,reddit
+386675d8,10,"['snope', '2751.jpeg']",0.0,snope

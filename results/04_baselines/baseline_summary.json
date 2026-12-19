@@ -1,0 +1,13 @@
+{
+  "best_on_validation": {
+    "features": "Text+Image",
+    "model": "SVM-RBF",
+    "test_accuracy": 0.7863,
+    "test_f1": 0.7811
+  },
+  "references_test_accuracy": {
+    "majority_class": 0.5477,
+    "platform_only": 0.7309
+  },
+  "n_runs": 12
+}

@@ -1,0 +1,17 @@
+{
+  "model": "SVM",
+  "seeds_used": 30,
+  "files": [
+    "results_SVM.csv"
+  ],
+  "best_run": {
+    "method": "KOA",
+    "seed": 8,
+    "params": {
+      "C": 1.0264916102580528,
+      "gamma_mult": 0.696524955351054
+    },
+    "test_f1": 0.7749
+  },
+  "default_test_f1": 0.7747
+}

@@ -1,0 +1,8 @@
+platform,n,pct_real,acc_model,acc_platform_rule
+apnews,108,0.898,0.898,0.898
+cdc_gov,41,1.0,0.902,1.0
+cnn,347,0.888,0.882,0.888
+reddit,602,0.243,0.919,0.757
+snope,1136,0.34,0.703,0.66
+twitter,140,0.393,0.607,0.607
+washingtonpost,153,0.719,0.719,0.719

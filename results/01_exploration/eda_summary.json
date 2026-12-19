@@ -1,0 +1,35 @@
+{
+  "n_rows": 16909,
+  "columns": [
+    "text",
+    "image_path",
+    "entity_id",
+    "topic",
+    "fine-grained label",
+    "label",
+    "knowledge_embedding",
+    "description",
+    "relation",
+    "platform",
+    "author",
+    "date",
+    "comment"
+  ],
+  "detected_columns": {
+    "text": "text",
+    "image": "image_path",
+    "topic": "topic",
+    "platform": "platform",
+    "date": "date",
+    "fine": "fine-grained label",
+    "label": "label"
+  },
+  "label_counts": {
+    "0": 9407,
+    "1": 7502
+  },
+  "images_found": 16909,
+  "images_distinct": 14726,
+  "text_words_median": 20.0,
+  "text_words_p99": 2305.439999999988
+}
